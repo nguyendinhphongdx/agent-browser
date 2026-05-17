@@ -1,0 +1,20 @@
+node_modules/
+.DS_Store
+*.log
+dist/
+build/
+.output/
+.wxt/
+.env
+.env.local
+
+# Native host runtime data
+host/.data/
+~/.agent-browser/
+
+# Editor
+.vscode/
+.idea/
+
+# Claude Code local overrides
+.claude/settings.local.json

@@ -1,0 +1,26 @@
+{
+  "name": "agent-browser",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "host",
+    "extension"
+  ],
+  "scripts": {
+    "setup": "tsx scripts/setup.ts",
+    "host": "npm run -w @agent-browser/host dev",
+    "mcp-stdio": "npm run -w @agent-browser/host mcp-stdio",
+    "extension": "npm run -w @agent-browser/extension dev",
+    "typecheck": "npm run -w @agent-browser/shared typecheck && npm run -w @agent-browser/host typecheck && npm run -w @agent-browser/extension typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20.10.0"
+  }
+}
